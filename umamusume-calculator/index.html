@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Uma Musume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #f4f4f9;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #333;
+    }
+    select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      background-color: #ff6b81;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    button:hover {
+      background-color: #ff4757;
+    }
+    .resultado {
+      margin-top: 20px;
+      padding: 15px;
+      background-color: #eef9f5;
+      border-left: 5px solid #2ed573;
+      border-radius: 4px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Planificador de Carrera 🐴</h1>
+    
+    <!-- Selector de Chica -->
+    <div class="form-group">
+      <label for="umaSelect">Selecciona tu Uma Musume:</label>
+      <select id="umaSelect">
+        <option value="">Cargando chicas...</option>
+      </select>
+    </div>
+
+    <!-- Selector de Rango -->
+    <div class="form-group">
+      <label for="rankSelect">Selecciona el Rango Objetivo:</label>
+      <select id="rankSelect">
+        <option value="">-- Elige un rango --</option>
+        <option value="A">Rango A</option>
+        <option value="S">Rango S</option>
+        <option value="UG">Rango UG</option>
+      </select>
+    </div>
+
+    <!-- Selección de Mazo (6 Cartas de Soporte) -->
+    <div class="form-group">
+      <label>Tu Mazo de Soporte (Máximo 6 cartas):</label>
+      <div id="cartasContainer" style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px;">
+        <!-- JavaScript insertará los 6 menús desplegables aquí -->
+      </div>
+    </div>
+
+    <button onclick="calcularGuia()">Generar Objetivo</button>
+
+    <div id="resultado" class="resultado"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

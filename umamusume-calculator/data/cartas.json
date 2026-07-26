@@ -1,0 +1,72 @@
+[
+  {
+    "id": "kitasan_black",
+    "nombre": "Kitasan Black",
+    "rarezca": "SSR",
+    "tipo": "Speed",
+    "tier": "S"
+  },
+  {
+    "id": "super_creek",
+    "nombre": "Super Creek",
+    "rarezca": "SSR",
+    "tipo": "Stamina",
+    "tier": "S"
+  },
+  {
+    "id": "fine_motion",
+    "nombre": "Fine Motion",
+    "rarezca": "SSR",
+    "tipo": "Wisdom",
+    "tier": "S"
+  },
+  {
+    "id": "el_condor_pasa",
+    "nombre": "El Condor Pasa",
+    "rarezca": "SSR",
+    "tipo": "Power",
+    "tier": "A"
+  },
+  {
+    "id": "eishin_flash",
+    "nombre": "Eishin Flash",
+    "rarezca": "SR",
+    "tipo": "Speed",
+    "tier": "A"
+  },
+  {
+    "id": "oguri_cap",
+    "nombre": "Oguri Cap",
+    "rarezca": "SSR",
+    "tipo": "Power",
+    "tier": "S"
+  },
+  {
+    "id": "maruzensky",
+    "nombre": "Maruzensky",
+    "rarezca": "SSR",
+    "tipo": "Speed",
+    "tier": "S"
+  },
+  {
+    "id": "rice_shower",
+    "nombre": "Rice Shower",
+    "rarezca": "SSR",
+    "tipo": "Power",
+    "tier": "A"
+  },
+  {
+    "id": "mejiro_mcqueen",
+    "nombre": "Mejiro McQueen",
+    "rarezca": "SSR",
+    "tipo": "Stamina",
+    "tier": "A"
+  },
+  {
+    "id": "narita_top_road",
+    "nombre": "Narita Top Road",
+    "rarezca": "SSR",
+    "tipo": "Speed",
+    "tier": "S"
+  }
+]

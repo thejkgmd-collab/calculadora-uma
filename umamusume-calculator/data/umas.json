@@ -1,0 +1,54 @@
+[
+  {
+    "id": "special_week",
+    "nombre": "Special Week",
+    "rarezca": 3,
+    "distancia_favorita": "Medium / Long",
+    "estrategia": "Pacekeeper",
+    "carreras_objetivo": [
+      "Japan Cup",
+      "Arima Kinen"
+    ]
+  },
+  {
+    "id": "silence_suzuka",
+    "nombre": "Silence Suzuka",
+    "rarezca": 3,
+    "distancia_favorita": "Mile / Medium",
+    "estrategia": "Runner",
+    "carreras_objetivo": [
+      "Takarazuka Kinen"
+    ]
+  },
+  {
+    "id": "tokai_teio",
+    "nombre": "Tokai Teio",
+    "rarezca": 3,
+    "distancia_favorita": "Medium",
+    "estrategia": "Pacekeeper",
+    "carreras_objetivo": [
+      "Satsuki Sho",
+      "Japanese Derby"
+    ]
+  },
+  {
+    "id": "vodka",
+    "nombre": "Vodka",
+    "rarezca": 3,
+    "distancia_favorita": "Mile / Medium",
+    "estrategia": "Late Surger",
+    "carreras_objetivo": [
+      "Yasuda Kinen"
+    ]
+  },
+  {
+    "id": "daiwa_scarlet",
+    "nombre": "Daiwa Scarlet",
+    "rarezca": 2,
+    "distancia_favorita": "Mile / Medium",
+    "estrategia": "Runner",
+    "carreras_objetivo": [
+      "Oka Sho"
+    ]
+  }
+]
